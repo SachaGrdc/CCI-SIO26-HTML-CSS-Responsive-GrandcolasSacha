@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 2 - inline, inline-block et block</title>
+    <style>
+        .e {
+            width: 80px;
+            height: 40px;
+            padding: 10px;
+            margin: 10px;
+            background: #ffc9c9;
+        }
+        .g1 .e { display: inline; }
+        .g2 .e { display: inline-block; }
+        .g3 .e { display: block; }
+
+        .menu a {
+            display: inline-block;
+            height: 40px;
+            line-height: 40px;
+            padding: 0 15px;
+            background: #a5d8ff;
+            color: #1c1c1c;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <p class="g1">
+        <span class="e">Un</span> <span class="e">Deux</span> <span class="e">Trois</span>
+    </p>
+    <p class="g2">
+        <span class="e">Un</span> <span class="e">Deux</span> <span class="e">Trois</span>
+    </p>
+    <p class="g3">
+        <span class="e">Un</span> <span class="e">Deux</span> <span class="e">Trois</span>
+    </p>
+
+    <nav class="menu">
+        <a href="#">Accueil</a>
+        <a href="#">Projets</a>
+        <a href="#">Contact</a>
+    </nav>
+</body>
+</html>
