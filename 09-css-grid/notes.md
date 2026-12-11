@@ -29,5 +29,5 @@
    }
    ```
 
-4. `fr` veut dire « fraction ». C'est une part de la place disponible. Par exemple, avec `1fr 2fr` la deuxième colonne est deux fois plus large que la première.
+4. `fr` veut dire « fraction ». C'est une part de la place disponible. Par exemple avec `1fr 2fr` la deuxième colonne est deux fois plus large que la première.
 5. `minmax()` permet de donner une taille minimum et une taille maximum. Avec `minmax(200px, 1fr)` la colonne fait au moins 200 px et peut s'agrandir s'il reste de la place.
