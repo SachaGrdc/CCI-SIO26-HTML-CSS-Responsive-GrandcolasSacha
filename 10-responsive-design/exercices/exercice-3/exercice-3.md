@@ -1,0 +1,9 @@
+# Exercice 3
+
+Pour cet exercice, j'ai choisi de placer mon point de rupture à 600px.
+
+Pour trouver cette largeur, j'ai ouvert ma page dans le navigateur en mode appareil et j'ai réduit la fenêtre petit à petit. Quand on passe juste sous les 580px, les deux cartes côte à côte n'ont plus assez de place pour tenir ensemble et elles basculent l'une sous l'autre (avec leurs 260px de base, les 20px d'espace entre elles et les marges de la page sur les côtés, ça ne rentre plus). À cette taille-là, les marges de 40px sur les côtés du bandeau bleu et du pied de page prennent aussi un peu trop de place pour rien. En continuant de réduire vers 400px, le lien « Contact » du menu passe tout seul sur une deuxième ligne, ce qui ne fait pas très propre. J'ai donc arrondi à 600px pour basculer directement en affichage mobile juste avant que la mise en page ne commence à casser.
+
+Pour appliquer les changements, j'ai écrit `@media (max-width: 600px) { ... }` tout en bas du fichier CSS. Le mot `@media` permet de poser une condition, et `(max-width: 600px)` veut simplement dire que les règles entre les accolades ne s'appliquent que si la fenêtre fait 600px de large ou moins. Si l'écran est plus grand que 600px, le navigateur ignore ce bloc et garde le style normal de base.
+
+Dans cette media query, j'ai diminué le padding du bandeau et du pied de page (`15px 20px`) pour libérer un peu de place sur l'écran du téléphone. J'ai mis `flex-direction: column` sur le menu pour afficher les liens les uns sous les autres avec un petit écart (`gap: 12px`). J'ai fait la même chose sur `.activites` pour empiler les cartes et j'ai ajouté `flex: none` et `width: 100%` sur `.carte`. Ça permet aux cartes de prendre toute la largeur disponible sans que leur ancienne base de 260px ne devienne une hauteur fixe quand elles sont en colonne.
