@@ -1,0 +1,103 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.bandeau {
+    width: 100%;
+    padding: 16px 20px;
+    background: #1d3557;
+    color: #fff;
+}
+
+.bandeau h1 {
+    margin: 0 0 12px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.page {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.intro {
+    margin-bottom: 24px;
+}
+
+.photo {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+}
+
+
+.activites {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.carte {
+    width: auto;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.carte h2 {
+    margin-top: 0;
+}
+
+.carte p {
+    margin-bottom: 0;
+}
+
+.pied {
+    width: 100%;
+    padding: 16px 20px;
+    background: #eee;
+}
+
+.pied p {
+    margin: 0;
+}
+
+@media (min-width: 600px) {
+    .bandeau,
+    .pied {
+        padding: 20px 40px;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 16px 24px;
+    }
+
+    .activites {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .activites {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
